@@ -1,0 +1,10 @@
+CREATE DATABASE grafico_php;
+USE grafico_php;
+
+CREATE TABLE precos (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  ano INT NOT NULL,
+  cesta_basica DECIMAL(10,2) NOT NULL,
+  dolar DECIMAL(10,2) NOT NULL,
+  gasolina DECIMAL(10,2) NOT NULL
+);
